@@ -16,7 +16,8 @@ const goldText = document.querySelector("#goldText");
 const monsterStats = document.querySelector("#monsterStats");
 const monsterName = document.querySelector("#monsterName");
 const monsterHealthText = document.querySelector("#monsterHealth");
-
+const locations = [];
+// Continue here, step 48
 // initialize buttons
 button1.onclick = goStore;
 button2.onclick = goCave;
