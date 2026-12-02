@@ -34,3 +34,9 @@ function goStore() {
 function goCave() {}
 
 function fightDragon() {}
+
+function buyHealth() {}
+
+function buyWeapon() {}
+
+function goTown() {}
