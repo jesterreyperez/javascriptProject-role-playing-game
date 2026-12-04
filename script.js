@@ -169,6 +169,8 @@ function goFight() {
   monsterHealthText.innerText = monsterHealth; //Update the text for the current monster's name and health.
 }
 
-function attack() {}
+function attack() {
+  text.innerText = "The " + monsters[fighting].name + " attacks.";
+}
 
 function dodge() {}
