@@ -86,6 +86,12 @@ const locations = [
     "button functions": [restart, restart, restart],
     text: "You die. &#x2620;", //The the code for the &#x2620 will be updated later, emoticon text to properly display on the page.
   },
+  {
+    name: "win",
+    "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
+    "button functions": [restart, restart, restart],
+    text: "You defeat the dragon! YOU WIN THE GAME! &#x1F389;",
+  },
 ];
 
 // initialize buttons
