@@ -22,6 +22,7 @@ const weapons = [
   { name: "claw hammer", power: 50 },
   { name: "sword", power: 100 },
 ];
+
 const locations = [
   {
     name: "town square",
@@ -84,13 +85,28 @@ function buyHealth() {
     healthText.innerText = health;
   } else {
     text.innerText = "You do not have enough gold to buy health.";
+    button2.innerText = "Sell weapon for 15 gold";
+    button2.onclick = sellWeapon;
   }
 }
 
+function sellWeapon() {}
+
 function buyWeapon() {
-  if (gold >= 30) {
-    gold -= 30;
-    currentWeaponIndex += 1;
+  if (currentWeaponIndex < weapons.length - 1) {
+    if (gold >= 30) {
+      gold -= 30;
+      currentWeaponIndex++;
+      goldText.innerText = gold;
+      let newWeapon = weapons[currentWeaponIndex].name; //let the player know about the bought weapon.
+      text.innerText = "You now have a " + newWeapon + ".";
+      inventory.push(newWeapon); //push new weapon inside inventory
+      text.innerText += " In your inventory you have: " + inventory;
+    } else {
+      text.innerText = "You do not have enough gold to buy a weapon.";
+    }
+  } else {
+    text.innerText = "You already have the most powerful weapon!";
   }
 }
 
