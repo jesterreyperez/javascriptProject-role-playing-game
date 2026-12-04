@@ -162,6 +162,11 @@ function fightDragon() {
 
 function goFight() {
   update(locations[3]);
+  monsterHealth = monsters[fighting].health; //Set monster's current health.
+  //Display the monster's stats.
+  monsterStats = document.querySelector("monsterStats");
+  monsterStats.style.display = "block";
+  monsterHealthText.innerText = monsterHealth; //Update the text for the current monster's name and health.
 }
 
 function attack() {}
