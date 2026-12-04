@@ -90,8 +90,6 @@ function buyHealth() {
   }
 }
 
-function sellWeapon() {}
-
 function buyWeapon() {
   if (currentWeaponIndex < weapons.length - 1) {
     if (gold >= 30) {
@@ -107,6 +105,19 @@ function buyWeapon() {
     }
   } else {
     text.innerText = "You already have the most powerful weapon!";
+  }
+}
+
+function sellWeapon() {
+  //Stop selling your 1 and only weapon
+  if (inventory.length > 1) {
+    gold += 15;
+    goldText.innerText = gold;
+    let currentWeapon = inventory.shift(); //Take the first element inside the inventory and assign it as your weapon.
+    text.innerText = "You sold a " + currentWeapon + ".";
+    text.innerText += " In your inventory you have: " + inventory;
+  } else {
+    text.innerText = "Don't sell your only weapon!";
   }
 }
 
