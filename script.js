@@ -153,3 +153,7 @@ function goFight() {
   fighting = 2;
   goFight();
 }
+
+function attack() {}
+
+function dodge() {}
