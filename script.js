@@ -155,9 +155,13 @@ function fightBeast() {
   goFight();
 }
 
-function goFight() {
+function fightDragon() {
   fighting = 2;
   goFight();
+}
+
+function goFight() {
+  update(locations[3]);
 }
 
 function attack() {}
