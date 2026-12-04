@@ -80,6 +80,12 @@ const locations = [
     "button functions": [goTown, goTown, goTown],
     text: 'The monster screams "Arg!" as it dies. You gain experience points and find gold.',
   },
+  {
+    name: "lose",
+    "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
+    "button functions": [restart, restart, restart],
+    text: "You die. &#x2620;", //The the code for the &#x2620 will be updated later, emoticon text to properly display on the page.
+  },
 ];
 
 // initialize buttons
