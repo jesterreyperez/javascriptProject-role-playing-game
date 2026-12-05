@@ -6,6 +6,8 @@ This is one of my beginner JavaScript projects, built as part of my journey towa
 
 ## Live Demo
 
+<img scr="screenshots/rpg-screenshot.png" alt="RPG screenshot">
+
 Play the game here: [Role Playing Game](https://jesterreyperez.github.io/javascriptProject-role-playing-game/)
 
 ## What I Learned
